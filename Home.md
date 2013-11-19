@@ -19,8 +19,7 @@ Welcome to the game-on wiki!
  * Minor changes to repeat animations, no cycles
 
 * v1.0.1
- * Leaderboard changes
-  * Drag-n-drop functionality -> check boxes
+ * Leaderboard changes: Drag-n-drop functionality -> check boxes
 
 * v1.0.0
  * Analysis functionality added to clipboard
