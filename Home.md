@@ -1,1 +1,29 @@
 Welcome to the game-on wiki!
+
+***
+
+## Changelog
+
+* v1.0.5
+ * Dynamic store fields
+ * Small light-box updates
+
+* v1.0.4
+ * Smoothed animations for all task stages, repeat cycles re-added
+ * Limits on repeating tasks
+ * Optional time requirements on posts
+ * Limits on store purchases
+
+* v1.0.3
+ * Changes to analysis
+ * Minor changes to repeat animations, no cycles
+
+* v1.0.1
+ * Leaderboard changes
+  * Drag-n-drop functionality -> check boxes
+
+* v1.0.0
+ * Analysis functionality added to clipboard
+ * Animations for normal task stages using jQuery.show() not jQuery.animate()
+ * Penalties added for purchasing store items
+ * Item link hotfix, no url concatination
