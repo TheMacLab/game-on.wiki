@@ -3,7 +3,7 @@ Welcome to the game-on wiki!
 ***
 
 ## Changelog
-*v1.1.2
+* v1.1.2
  * Password lock ability to completion/mastery stages of tasks
  * Added in new cryptography script for password use
  * Additional documentation in task shortcode file
