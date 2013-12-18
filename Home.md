@@ -3,6 +3,10 @@ Welcome to the game-on wiki!
 ***
 
 ## Changelog
+* v1.1.3
+ * Made plugin activation smoother
+ * Modified clipboard's CSS to correct WP 3.8 styling
+
 * v1.1.2
  * Password lock ability to completion/mastery stages of tasks
  * Added in new cryptography script for password use
