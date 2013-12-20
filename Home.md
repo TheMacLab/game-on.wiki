@@ -3,6 +3,10 @@ Welcome to the game-on wiki!
 ***
 
 ## Changelog
+* v1.1.4
+ * Added inline shortcode functionality
+ * Added ability to have store items inside of tasks
+
 * v1.1.3
  * Made plugin activation smoother
  * Modified clipboard's CSS to correct WP 3.8 styling
