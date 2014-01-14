@@ -3,6 +3,10 @@ Welcome to the game-on wiki!
 ***
 
 ## Changelog
+* v1.1.8
+ * Added Email shortcode functionality.
+ * Added a messaging system for admins. 
+
 * v1.1.4
  * Added inline shortcode functionality
  * Added ability to have store items inside of tasks
