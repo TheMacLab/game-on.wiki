@@ -1,14 +1,14 @@
-## Getting Started With Game-On
+### Getting Started With Game-On
 
-### 1. Installing A Localhost
+#### 1. Installing A Localhost
 If you don't already have a localhost installation you have a choice of many, but to keep things simple, we like to stick to these two:
 * <a href="http://www.mamp.info/en/downloads/" target="_blank">MAMP for Mac</a> | <a href="http://www.mamp.info/en/mamp_windows.html" target="_blank">MAMP for Windows</a>
 * <a href="https://www.apachefriends.org/download.html" target="_blank">XAMPP</a>
 
-### 2. Installing Wordpress
+#### 2. Installing Wordpress
 Downloading and installing the latest <a href="https://wordpress.org/download/" target="_blank">Wordpress</a> version is the next step.
 
-### 3. Installing Git
+#### 3. Installing Git
 
 __NOTE: We require that you run the following commands to configure your git installation in either Terminal or CMD (omitting `$`):__
 
@@ -25,7 +25,7 @@ This will hopefully prevent any future issues with spontaneous file permission c
 
 Your next step is to install our github client of choice (requires that git is installed): <a href="http://www.sourcetreeapp.com/" target="_blank">SourceTree</a>.  Our entire team uses it and it is excellent when it comes to improving workflow!  Also, there are some serious issues with the Official Github App and SourceTree offers much more control.
 
-### 4. Cloning Game-On
+#### 4. Cloning Game-On
 
 The second to last step is to clone the game-on master branch!  
 
@@ -63,13 +63,13 @@ But to just get you started, here's a little cheatsheet:
 
 `Adding/Removing`  files is necessary to create commits.  Files cannot be commited if they haven't been first added to the `index`.  Note that "removing" files using SourceTree actually deletes the files instead of simply checking them out.  So, use the "reset this file..." option when attempting to reset changes on an unstaged file.
 
-### 6. Forking Game-On
+#### 6. Forking Game-On
 
 Open the TheMacLab/game-on main repository page on Github.  Then click the fork button in the upper right-hand corner (not the numbers!) and Github should begin creating your remote repository for you.  After your fork has been created, notice the clone URL field at the bottom of the right side-bar, above the "Clone in Desktop" and "Download ZIP" buttons.  Copy the URL and then switch back to your repo in SourceTree.  On the left side-bar, under the branch list, you should see a list of "Remotes".  Right click the "Remotes" label and select "New Remote".
 
 You will be presented with another drop-down, the first two fields are the most important.  The first is what your remote will be called, for simplicity and consistency, call it "fork".  The second field will be where you paste the URL that you just copied.  After hitting "Ok", you've successfully linked your fork to your local repository and now you can easily push to it!
 
-### Other Important Info
+#### Other Important Info
 
 * The key to any projects success is communication, so when writing an email (or making a pull request or issue) that has to do with a bug, a new feature, or simply a question, make sure that everyone is included.  If someone isn't on the same page as everyone else, that leads to unnecessary work being done, and we don't want that!
 
