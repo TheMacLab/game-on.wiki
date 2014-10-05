@@ -1,5 +1,3 @@
-### Getting Started With Game-On
-
 #### 1. Installing A Localhost
 If you don't already have a localhost installation you have a choice of many, but to keep things simple, we like to stick to these two:
 * <a href="http://www.mamp.info/en/downloads/" target="_blank">MAMP for Mac</a> | <a href="http://www.mamp.info/en/mamp_windows.html" target="_blank">MAMP for Windows</a>
@@ -85,7 +83,7 @@ You will be presented with another drop-down, the first two fields are the most 
 
 * * *
 
-That's about it.  If you made it this far, congrats!
+That's about it.  If you made it this far, congrats!  __Make sure to read up on our syntax rules [here](https://github.com/TheMacLab/game-on/wiki).__
 
 _Good luck and happy coding!_
 ~ <a href="https://github.com/foresthoffman" target="_blank">@foresthoffman</a> and <a href="https://github.com/TheMacLab/game-on/network/members" target="_blank">the Mac Lab team</a>
