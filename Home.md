@@ -1,10 +1,8 @@
 Welcome to the game-on wiki!
 
-
-
 ***
 
-#### Syntax
+#### Syntax Rules
 
 We are sticking very closely to the <a href="http://make.wordpress.org/core/handbook/coding-standards/php/" target="_blank">Wordpress syntax standards</a>; however, we have made some changes of our own that we feel are more logical.
 
@@ -12,7 +10,7 @@ Everything except for using `echo` (on that in a minute), should follow the K&R 
 
 **Naming Conventions**
 
-Functions, variables, etc. in all languages should use the format: go_*function_name*.  Lowercase with underscores to separate words.
+Functions, variables, etc. in all languages should use the format, go_{function_name}, when in the global scope.  Lowercase with underscores to separate words.
 
 **Functions**
 
@@ -20,7 +18,7 @@ All functions will be declared using the "go_" prefix followed by a unique name,
 
 ```
 function go_add ($param1, $param2) {
-	return($param1 + $param2);
+	return ($param1 + $param2);
 }
 ```
 
@@ -106,6 +104,7 @@ JavaScript/jQuery code should always be set below the HTML elements that it is a
 Another tip is to create JavaScript functions when possible so that you aren't unknowingly overriding variables in the global scope or duplicating code that is used in multiple places in the code.  For example in <a href="https://github.com/TheMacLab/game-on/blob/master/types/tasks/task_shortcode.php" target="_blank">`types/tasks/task_shortcode.php`</a> we have a rather large script tag in the `go_task_shortcode()` function.  In that script tag we have multiple functions that use very similar data such as the stage that a task is in; however, we don't want these variables to override one another, so we stick them into separate functions.
 
 * * *
+
 #### Documentation
 
 Please leave a newline for all comments and if the comment is describing a function leave a space above the comment to make it easier to read.  Comments should be short and sweet.
