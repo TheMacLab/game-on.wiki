@@ -1,5 +1,7 @@
 Welcome to the game-on wiki!
 
+__If you don't already have your development workspace set up, see this [page](https://github.com/TheMacLab/game-on/wiki/Getting-Started)!__
+
 ***
 
 #### Syntax Rules
