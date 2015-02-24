@@ -6,4 +6,4 @@
 
 <a href="https://edex.adobe.com/group/game-on/discussion/899fb684/" target="_blank">AEE | Game On 2.0 Feature Requests & Bug Reports</a>
 
-<a href="https://docs.google.com/spreadsheets/d/1b01A-1nzXmMU3K9tlwtduXWQ6m0l_vClWV5towwc3iU/edit?usp=sharing" target="_blank">Features to Add and Bugs to Squish</a>
+<a href="https://huboard.com/TheMacLab/game-on/#/" target="_blank">Features to Add and Bugs to Squish</a>
