@@ -12,12 +12,12 @@ __NOTE: We require that you run the following commands to configure your git ins
 
 On Mac OSX/Linux:
 ```
-$ git config --global core.filemode false; git config --global core.autocrlf input
+$ git config core.filemode false; git config core.autocrlf input
 ```
 
 On Windows:
 ```
-$ git config --global core.filemode false; git config --global core.autocrlf true
+$ git config core.filemode false; git config core.autocrlf true
 ```
 This will hopefully prevent any future issues with spontaneous file permission changes.
 
